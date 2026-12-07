@@ -7,6 +7,7 @@ Modern Portfolio Website with CSS Custom Variables and Dark Mode
 ## 👩‍💻 Developed By
 
 PRATHIKSHA V
+https://prathiksha-v123.github.io/prathiksha-portfolio/#projects
 
 ## 🎯 About the Project
 
